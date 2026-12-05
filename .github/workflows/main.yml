@@ -34,4 +34,3 @@ jobs:
         with:
           name: SolsRngMacro-debug-apk
           path: SolsRngMacro/app/build/outputs/apk/debug/app-debug.apk
-          
